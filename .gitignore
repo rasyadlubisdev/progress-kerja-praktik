@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.venv-*/
+env/
+
+# Data wajah / biometrik (jangan di-push)
+4_web/registered_faces/
+5_inference/**/*.png
+5_inference/results/
